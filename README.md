@@ -78,16 +78,16 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://YOUR-STATS-APP.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=C9D1D9&ring_color=00F5A0&count_private=true&include_all_commits=true" height="170" />
-  <img src="https://YOUR-STATS-APP.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5A0&text_color=C9D1D9&langs_count=8" height="170" />
+  <img src="https://YOUR-STATS-APP.vercel.app/api?username=mouncefik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=C9D1D9&ring_color=00F5A0&count_private=true&include_all_commits=true" height="170" />
+  <img src="https://YOUR-STATS-APP.vercel.app/api/top-langs/?username=mouncefik&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5A0&text_color=C9D1D9&langs_count=8" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=00F5A0&fire=00D9F5&currStreakNum=00F5A0&sideNums=00D9F5&currStreakLabel=00F5A0&sideLabels=C9D1D9&dates=8B949E&stroke=00D9F5" height="170" />
+  <img src="https://streak-stats.demolab.com?user=mouncefik&hide_border=true&background=0D1117&ring=00F5A0&fire=00D9F5&currStreakNum=00F5A0&sideNums=00D9F5&currStreakLabel=00F5A0&sideLabels=C9D1D9&dates=8B949E&stroke=00D9F5" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&hide_border=true&bg_color=0D1117&color=00D9F5&line=00F5A0&point=0061FF&area=true&area_color=00F5A0" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mouncefik&hide_border=true&bg_color=0D1117&color=00D9F5&line=00F5A0&point=0061FF&area=true&area_color=00F5A0" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5A0,100:0061FF&height=3&section=header" width="100%" />
@@ -98,8 +98,4 @@ flowchart LR
   <a href="https://linkedin.com/in/mouncefikhoubi"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9F5" /></a>
   <a href="mailto:Mouncefikhoubi127+github@Gmail.com"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0" /></a>
   <a href="https://mouncefik.com"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D9F5" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0061FF,50:00D9F5,100:00F5A0&height=150&section=footer&text=build()%20%E2%86%92%20scale()%20%E2%86%92%20repeat()&fontSize=24&fontColor=0D1117&fontAlignY=68" width="100%" />
 </p>
