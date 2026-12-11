@@ -119,9 +119,9 @@ flowchart LR
 ## `~/contact $ ping mouncef`
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9F5" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0" /></a>
-  <a href="https://YOUR_WEBSITE"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D9F5" /></a>
+  <a href="https://linkedin.com/in/mouncefikhoubi"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9F5" /></a>
+  <a href="mailto:Mouncefikhoubi127+github@Gmail.com"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0" /></a>
+  <a href="https://mouncefik.com"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D9F5" /></a>
 </p>
 
 <p align="center">
