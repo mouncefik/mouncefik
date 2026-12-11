@@ -4,7 +4,7 @@
 <!-- ============================================================ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:0061FF&height=280&section=header&text=Mouncef%20Ikhoubi&fontSize=56&fontColor=0D1117&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:0061FF&height=280&section=header&text=Mouncef%20Ik&fontSize=56&fontColor=0D1117&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
@@ -21,23 +21,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5A0,100:0061FF&height=3&section=header" width="100%" />
 
-## `~/about $ cat mouncef.py`
 
-```python
-class MouncefIkhoubi:
-    role    = "AI Engineer · Backend Architect · Full-Stack Developer"
-    mission = "Turn complex ideas into reliable, scalable, intelligent products"
-
-    stack = {
-        "ai_engineering": ["LLM apps", "AI agents", "RAG pipelines", "workflow orchestration"],
-        "backend":        ["Python", "FastAPI", "Node.js", "REST APIs", "microservices"],
-        "architecture":   ["Clean Architecture", "event-driven", "multi-tenant SaaS"],
-        "cloud_infra":    ["AWS", "Docker", "Kubernetes", "CI/CD", "distributed services"],
-    }
-
-    def philosophy(self) -> str:
-        return "Intelligence is only useful when it's reliable at scale."
-```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5A0,100:0061FF&height=3&section=header" width="100%" />
 
