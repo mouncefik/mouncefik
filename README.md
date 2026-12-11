@@ -3,19 +3,11 @@
 <!--  3D graph needs: .github/workflows/profile-3d.yaml       -->
 <!-- ============================================================ -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:0061FF&height=280&section=header&text=Mouncef%20Ik&fontSize=56&fontColor=0D1117&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
-</p>
+
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00F5A0&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+--role+%22AI+Engineer%22;%24+deploy+--agents+--rag+--llm;%24+scale+--backend+--distributed;%24+echo+%22Ideas+%E2%86%92+reliable+products%22" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=profile_views&color=00D9F5&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=followers&style=for-the-badge&color=00F5A0&labelColor=0D1117" />
+  <img src="https://komarev.com/ghpvc/?username=mouncefik&label=profile_views&color=00D9F5&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/mouncefik?label=followers&style=for-the-badge&color=00F5A0&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/status-open__to__collaborate-00F5A0?style=for-the-badge&labelColor=0D1117" />
 </p>
 
