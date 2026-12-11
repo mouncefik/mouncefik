@@ -1,10 +1,10 @@
 <!-- ============================================================ -->
 <!--  Replace every YOUR_USERNAME below with your GitHub handle   -->
-<!--  3D graph needs: .github/workflows/profile-3d.yml (included) -->
+<!--  3D graph needs: .github/workflows/profile-3d.yaml       -->
 <!-- ============================================================ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:00D9F5,100:0061FF&height=260&section=header&text=Mouncef%20Ik&fontSize=64&fontColor=0D1117&stroke=00F5A0&strokeWidth=2&fontAlignY=42&desc=%3E%20AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=64&descAlign=50&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:0061FF&height=280&section=header&text=Mouncef%20Ikhoubi&fontSize=56&fontColor=0D1117&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
@@ -102,8 +102,8 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=C9D1D9&ring_color=00F5A0&count_private=true&include_all_commits=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5A0&text_color=C9D1D9&langs_count=8" height="170" />
+  <img src="https://YOUR-STATS-APP.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=C9D1D9&ring_color=00F5A0&count_private=true&include_all_commits=true" height="170" />
+  <img src="https://YOUR-STATS-APP.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5A0&text_color=C9D1D9&langs_count=8" height="170" />
 </p>
 
 <p align="center">
@@ -125,5 +125,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0061FF,50:00D9F5,100:00F5A0&height=140&section=footer&text=build()%20%E2%86%92%20scale()%20%E2%86%92%20repeat()&fontSize=24&fontColor=0D1117&fontAlignY=72" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0061FF,50:00D9F5,100:00F5A0&height=150&section=footer&text=build()%20%E2%86%92%20scale()%20%E2%86%92%20repeat()&fontSize=24&fontColor=0D1117&fontAlignY=68" width="100%" />
 </p>
