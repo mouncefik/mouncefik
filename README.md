@@ -4,7 +4,7 @@
 <!-- ============================================================ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:00D9F5,100:0061FF&height=260&section=header&text=Mouncef%20Ikhoubi&fontSize=64&fontColor=0D1117&stroke=00F5A0&strokeWidth=2&fontAlignY=42&desc=%3E%20AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=64&descAlign=50&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:00D9F5,100:0061FF&height=260&section=header&text=Mouncef%20Ik&fontSize=64&fontColor=0D1117&stroke=00F5A0&strokeWidth=2&fontAlignY=42&desc=%3E%20AI%20Engineer%20%7C%20Backend%20Architect%20%7C%20Full-Stack%20Dev&descSize=20&descAlignY=64&descAlign=50&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
